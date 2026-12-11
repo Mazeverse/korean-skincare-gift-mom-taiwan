@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://korean-skincare-gift-mom-taiwan.vercel.app/sitemap.xml
